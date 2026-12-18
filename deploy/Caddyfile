@@ -1,0 +1,7 @@
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy app:3000 {
+		# Running calls keep their connection when Caddy reloads its settings.
+		stream_close_delay 5m
+	}
+}

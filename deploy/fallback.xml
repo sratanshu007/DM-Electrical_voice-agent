@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Host this file on a DIFFERENT server (for example your company website) and set it as Plivo's Fallback Answer URL.
+     If our server is down, Plivo reads this and rings the staff phone. Replace both numbers. -->
+<Response>
+  <Dial callerId="91PLIVO_NUMBER" timeout="40"><Number>91STAFF_NUMBER</Number></Dial>
+</Response>

@@ -1,0 +1,14 @@
+node_modules
+.env
+.env.*
+!.env.example
+data
+backups
+lines
+*.log
+*.pem
+*.key
+*.p12
+*.sqlite*
+*.db
+.DS_Store
